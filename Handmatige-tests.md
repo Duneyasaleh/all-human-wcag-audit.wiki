@@ -7,5 +7,5 @@ Als je de keyboard op de tab toets door de website heen klikt is er een duidelij
 (Voor de screenreader test heb ik NVDA geïnstalleerd) Als je de screenreader op de tab toets door de website heen klikt is er een duidelijke volgorde bij de tabjes, allen bij de eerste item van de menu leest eerst dat hoeveel link items zit in de knop en dat is wel verwarring vind ik, misschien is het beter als  leest wat voor button is en dan zeg hoeveel item er in zit.
 
 ### Interactive elements test
-Als je de screenreader op de tab toets door de interactieve linken, krijg alles eerst te horen 2 of 3 keer open op een nieuwe tab, maar je weet niet echt waar je staat, wat voor een link veracht je en dat is wel irritant voor de gebruikers vind ik. 
+Als je de screenreader op de tab toets door de interactieve linken, krijg alles eerst te horen 2 of 3 keer open op een nieuwe tab, maar je weet niet echt waar je staat, wat voor een link verwacht je en dat is wel irritant voor de gebruikers vind ik. 
 ![image](https://user-images.githubusercontent.com/54691201/197766165-9ade0aad-18e1-4aa7-8ff9-9ad58082d0b4.png)
