@@ -8,4 +8,6 @@ Als je de keyboard op de tab toets door de website heen klikt is er een duidelij
 
 ### Interactive elements test
 Als je de screenreader op de tab toets door de interactieve linken, krijg alles eerst te horen 2 of 3 keer open op een nieuwe tab, maar je weet niet echt waar je staat, wat voor een link verwacht je en dat is wel irritant voor de gebruikers vind ik. 
+
+ik zou dat oplossing met dat de nieuwe tab te open functie weg te hallen want, als blind bent heb je die functie niet echt want dat boeide niet of je staat wel op zelfde tab of niet. en laat het gelijk lezen wat voor link is.
 ![image](https://user-images.githubusercontent.com/54691201/197766165-9ade0aad-18e1-4aa7-8ff9-9ad58082d0b4.png)
