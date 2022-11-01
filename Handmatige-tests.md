@@ -13,6 +13,6 @@ ik zou dat oplossing met dat de nieuwe tab te open functie weg te hallen want, a
 ![image](https://user-images.githubusercontent.com/54691201/197766165-9ade0aad-18e1-4aa7-8ff9-9ad58082d0b4.png)
 
 en wat leuk tussendoor heb ik samen met Nazneen een fysieke testen gedaan, ze draagt een bril van -7 stetkt, en de test was met en zonder bril 
-<img src="https://user-images.githubusercontent.com/54691201/199356102-d724af88-2554-42e5-a5c4-292dc76f9b0f.png" style="width:50%">
+<img src="https://user-images.githubusercontent.com/54691201/199356102-d724af88-2554-42e5-a5c4-292dc76f9b0f.png" width="400">
 ![image](https://user-images.githubusercontent.com/54691201/199356130-d32f0c03-4794-4b68-9019-b9618a88c07c.png)
 
